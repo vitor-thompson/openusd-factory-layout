@@ -1,0 +1,2 @@
+# openusd-factory-layout
+
