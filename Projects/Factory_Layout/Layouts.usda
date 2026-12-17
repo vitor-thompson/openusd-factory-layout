@@ -1,0 +1,136 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            dictionary Front = {
+                double3 position = (50000, 0, 0)
+                double radius = 500
+            }
+            dictionary Perspective = {
+                double3 position = (1658.7989002784664, -395.8388829732, 1607.8839660157246)
+                double3 target = (-20.27658877311069, 6.646305020532282, 228.0375513618667)
+            }
+            dictionary Right = {
+                double3 position = (0, -50000, 0)
+                double radius = 500
+            }
+            dictionary Top = {
+                double3 position = (0, 0, 50000)
+                double radius = 500
+            }
+            string boundCamera = "/OmniverseKit_Persp"
+        }
+        dictionary omni_layer = {
+            string authoring_layer = "./Equipment.usda"
+            dictionary locked = {
+            }
+            dictionary muteness = {
+            }
+        }
+        dictionary renderSettings = {
+        }
+    }
+    defaultPrim = "World"
+    endTimeCode = 100
+    metersPerUnit = 0.01
+    startTimeCode = 0
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Equipment"
+    {
+        over "Lockers"
+        {
+            over "lockers_left"
+            {
+                float3 xformOp:rotateXYZ = (0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (1564.962876072425, 177.33461822306404, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:translate:pivot", "xformOp:rotateXYZ", "xformOp:scale", "!invert!xformOp:translate:pivot"]
+
+                over "Welding_locker" (
+                    variants = {
+                        string Looks = "Painted"
+                    }
+                )
+                {
+                }
+
+                over "Welding_locker_01" (
+                    variants = {
+                        string Looks = "Painted"
+                    }
+                )
+                {
+                }
+            }
+
+            over "lockers_right"
+            {
+                float3 xformOp:rotateXYZ = (0, 0, 180)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (1532.7290160761638, -119.52553201724038, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:translate:pivot", "xformOp:rotateXYZ", "xformOp:scale", "!invert!xformOp:translate:pivot"]
+
+                over "Welding_locker" (
+                    variants = {
+                        string Looks = "Painted"
+                    }
+                )
+                {
+                }
+
+                over "Welding_locker_01" (
+                    variants = {
+                        string Looks = "Painted"
+                    }
+                )
+                {
+                }
+            }
+        }
+
+        over "Walkway"
+        {
+            over "Stage"
+            {
+                over "PaintLines"
+                {
+                    over "Geometry"
+                    {
+                        over "Group"
+                        {
+                            float3 xformOp:rotateXYZ = (0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+                        }
+                    }
+                }
+            }
+        }
+
+        over "Welding_Line"
+        {
+            over "Welding_Assembly_Animated_Export"
+            {
+                over "root"
+                {
+                    token visibility = "inherited"
+
+                    over "GenericFence_U20__U23_11"
+                    {
+                        quatd xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (1500, -4000, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+                }
+            }
+        }
+    }
+}
+
